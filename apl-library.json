@@ -1,0 +1,18 @@
+{
+  "name": "boto3",
+  "version": "1.0.0",
+  "title": "مكتبة boto3 للغة APL",
+  "description": "حزمة أمازون AWS الرسمية. كلمات عربية للغة APL تلف حزمة boto3.",
+  "entry": "boto3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boto3"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boto3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boto3"
+}
